@@ -1,0 +1,19 @@
+# 系统与编辑器
+.DS_Store
+.idea/
+.vscode/
+
+# 前端依赖与打包产物（服务器上重新 pnpm install / pnpm build）
+frontend/node_modules/
+frontend/dist/
+
+# 后端虚拟环境与缓存（镜像构建时会在容器内重新安装）
+backend/.venv/
+__pycache__/
+*.pyc
+.ruff_cache/
+.mypy_cache/
+.pytest_cache/
+
+# 本地开发配置（只在本机使用，部署用的是 .env.production）
+backend/.env
