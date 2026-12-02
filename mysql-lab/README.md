@@ -36,6 +36,7 @@
 
 | 文件 | 用途 |
 |---|---|
+| [当前 30 道分类实操题](../backend/SQL练习题.md) | 按分类查看题目、要求和期望结果，在 PyCharm 查询控制台作答 |
 | [章节大纲](chapter-02/README.md) | 表关系、分节安排、验证方法 |
 | [题目](chapter-02/exercises.md) | 53 道分阶段业务题 |
 | [手写区](chapter-02/workbook.sql) | 在对应题号下填写 SQL，选区执行 |
