@@ -47,6 +47,7 @@ erDiagram
 
 | 文件 | 用途 |
 |---|---|
+| [practice/](practice/) | 当前 30 道专项练习逐题保存；包含题目、要求和期望结果，答案留给学习者填写 |
 | workbook.sql | PyCharm绑定mysql_lab会话，在题号下手写，执行选区 |
 | exercises.md | 53道业务题与统一口径 |
 | answers.sql | 分题参考SQL、事务与核对要点，不要求一次运行全篇 |
